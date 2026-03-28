@@ -1,0 +1,1055 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #22d3ee;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #22d3ee;
+}
+
+/* BUTTON */
+.btn {
+  padding: 8px 15px;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-top: 100px;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  color: #22d3ee;
+  text-shadow: 0 0 15px #22d3ee;
+}
+
+.hero p {
+  margin-top: 20px;
+  color: #cbd5f5;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 30px;
+}
+
+.primary-btn {
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.secondary-btn {
+  padding: 12px 25px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 80px;
+}
+
+.stats h2 {
+  color: #22d3ee;
+}
+
+.stats p {
+  color: #94a3b8;
+}
+
+/* STAR CONTAINERS */
+.stars {
+  position: fixed;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.stars.left {
+  left: 0;
+}
+
+.stars.right {
+  right: 0;
+}
+
+/* STAR STYLE */
+.stars span {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: white;
+  opacity: 0.3;
+  border-radius: 50%;
+  animation: starMove 12s linear infinite;
+}
+
+/* GLOW EFFECT */
+.stars span::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  top: -1px;
+  left: -1px;
+}
+
+/* ANIMATION */
+@keyframes starMove {
+  0% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-10vh);
+    opacity: 0;
+  }
+}
+
+/* AUTH PAGES (Login/Register) */
+
+.auth-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+/* GLASS EFFECT CARD */
+.auth-container {
+  width: 350px;
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.3);
+  text-align: center;
+}
+
+.auth-container h2 {
+  color: #22d3ee;
+  margin-bottom: 10px;
+}
+
+.auth-container p {
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.auth-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #020617;
+  color: white;
+}
+
+/* BUTTON */
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* SWITCH LINK */
+.switch {
+  margin-top: 15px;
+}
+
+.switch a {
+  color: #22d3ee;
+  text-decoration: none;
+}
+
+.auth-container button:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* QUIZ */
+.quiz-container {
+  width: 500px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(34,211,238,0.3);
+  text-align: center;
+}
+
+.quiz-container h2 {
+  margin-bottom: 20px;
+  color: #22d3ee;
+}
+
+.options button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #020617;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.options button:hover {
+  background: #22d3ee;
+}
+
+.selected {
+  background: linear-gradient(45deg, #22d3ee, #ec4899) !important;
+}
+
+#nextBtn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+}
+
+.progress {
+  margin-top: 15px;
+  color: #94a3b8;
+}
+
+/* HEADER */
+.quiz-header {
+  width: 80%;
+  margin: 40px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+/* USER */
+.user {
+  color: #22d3ee;
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+  width: 50%;
+  height: 8px;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  transition: 0.4s;
+}
+
+/* QUIZ FIX */
+.quiz-container {
+  width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(34,211,238,0.3);
+  text-align: center;
+}
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+}
+
+/* STARS */
+.stars {
+  position: fixed;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  pointer-events: none;
+}
+
+.stars.left { left: 0; }
+.stars.right { right: 0; }
+
+.stars span {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: white;
+  opacity: 0.3;
+  border-radius: 50%;
+  animation: starMove 10s linear infinite;
+}
+
+@keyframes starMove {
+  0% { transform: translateY(100vh); opacity: 0; }
+  50% { opacity: 0.4; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* HEADER */
+.quiz-header {
+  width: 80%;
+  margin: 40px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user { color: #22d3ee; }
+
+.progress-bar {
+  width: 50%;
+  height: 8px;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  transition: 0.4s;
+}
+
+/* QUIZ BOX */
+.quiz-container {
+  width: 500px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(34,211,238,0.3);
+  text-align: center;
+}
+
+.quiz-container h2 {
+  color: #22d3ee;
+}
+
+/* OPTIONS */
+.options button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #020617;
+  color: white;
+  cursor: pointer;
+}
+
+.options button:hover {
+  background: #22d3ee;
+}
+
+.selected {
+  background: linear-gradient(45deg, #22d3ee, #ec4899) !important;
+}
+
+/* NEXT BUTTON */
+#nextBtn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+}
+
+/* RESULT */
+.result-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+}
+
+.result-box h1 {
+  font-size: 40px;
+  color: #22d3ee;
+}
+
+.result-box a {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+.career-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.career-list li {
+  margin: 8px 0;
+  padding: 10px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 8px;
+}
+.college-list {
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.college-list li {
+  list-style: none;
+  background: #ecfdf5;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+.progress-bar {
+  width: 60%;
+  height: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #22d3ee, #ec4899);
+  transition: 0.4s;
+}
+.college-list {
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.college-list li {
+  list-style: none;
+  background: #ecfdf5;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* COLLEGE GRID */
+.college-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px;
+}
+
+/* INDIVIDUAL CARD */
+.college-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(34,211,238,0.3);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.college-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(34,211,238,0.5);
+}
+
+/* CARD TITLE */
+.college-card h2 {
+  color: #22d3ee;
+  margin: 10px 0;
+}
+
+/* CARD DETAILS */
+.college-card p {
+  color: #cbd5f5;
+  margin: 5px 0;
+}
+
+/* FAVORITE HEART */
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: transform 0.3s;
+}
+
+.heart.active {
+  color: #ec4899;
+  transform: scale(1.3);
+}
+/* College Cards */
+.college-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px 60px;
+}
+
+.college-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.college-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.5);
+}
+
+.college-card h2 {
+  color: #22d3ee;
+  margin-bottom: 5px;
+}
+
+.college-card p {
+  margin: 4px 0;
+  color: #cbd5f5;
+}
+
+.college-card .heart {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.college-card .heart.active {
+  color: #ec4899;
+  transform: scale(1.2);
+}
+
+.college-card .courses {
+  margin-top: 8px;
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.college-card .highlight {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* ===== FEATURES MENU ===== */
+.features-menu {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  min-height: 60vh;
+  text-align: center;
+  position: relative;
+}
+
+.features-menu h2 {
+  color: #22d3ee;
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #22d3ee;
+}
+
+.features-menu ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.features-menu ul li {
+  margin: 15px 0;
+}
+
+.features-menu ul li a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+.features-menu ul li a:hover {
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  transform: scale(1.05);
+}
+
+/* Primary button inside features menu */
+.features-menu .primary-btn {
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.features-menu .primary-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===== CONTACT SECTION ===== */
+.feature-contact {
+  display: none;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid #22d3ee;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 10px #22d3ee;
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  box-shadow: 0 0 25px #22d3ee, 0 0 50px #06b6d4;
+  transform: translateY(-5px);
+}
+
+.contact-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #22d3ee;
+  margin-bottom: 15px;
+}
+
+.contact-info h4 {
+  margin: 0;
+  color: #22d3ee;
+}
+
+.contact-info p {
+  margin: 5px 0 0;
+  color: #fff;
+}
+
+/* ===== FEEDBACK SECTION ===== */
+.feature-feedback {
+  display: none;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#feedbackForm input,
+#feedbackForm textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #22d3ee;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  outline: none;
+}
+
+#feedbackForm button {
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#feedbackForm button:hover {
+  transform: scale(1.05);
+}
+
+/* Feedback display */
+.feedback-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #22d3ee;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 10px auto;
+  max-width: 500px;
+  color: #fff;
+}
+
+.feedback-item h4 {
+  margin: 0 0 5px;
+  color: #22d3ee;
+}
+
+.feedback-item p {
+  margin: 0;
+}
+
+/* ===== FIX BUTTON OVERLAP IN FEEDBACK ===== */
+
+/* Make form buttons spaced properly */
+#feedbackForm button {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Separate Back button from form */
+.feature-feedback .primary-btn {
+  display: block;
+  margin-top: 25px;
+  width: 200px;
+}
+
+/* Add spacing between form and feedback list */
+#feedbackList {
+  margin-top: 20px;
+}
+
+/* Optional: center everything nicely */
+.feature-feedback {
+  gap: 10px;
+}
+/* ===== PREVENT EXTRA SCROLL IN FEEDBACK ===== */
+
+/* Limit feedback section height */
+.feature-feedback {
+  overflow: hidden;
+}
+
+/* Make feedback list scrollable instead of full page */
+#feedbackList {
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* Smooth scrollbar (optional premium look) */
+#feedbackList::-webkit-scrollbar {
+  width: 6px;
+}
+
+#feedbackList::-webkit-scrollbar-thumb {
+  background: #22d3ee;
+  border-radius: 10px;
+}
+/* ===== QUIZ FEATURE ===== */
+.feature-quiz {
+  display: none;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.feature-quiz a,
+.feature-quiz button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.feature-quiz a:hover,
+.feature-quiz button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .contact-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .features-menu ul li a {
+    font-size: 16px;
+  }
+}
+/* ===== FIX OVERLAP ISSUE ===== */
+
+/* All sections should behave properly */
+section {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+/* Push content below navbar */
+body {
+  padding-top: 80px;
+}
+
+/* Make navbar fixed (optional but clean UI) */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(2, 6, 23, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+/* Prevent overlap between sections */
+#homeSection,
+#featureMenu,
+#contactSection,
+#feedbackSection,
+#quizFeatureSection {
+  min-height: calc(100vh - 80px);
+}
+
+/* Smooth transition */
+section {
+  transition: all 0.3s ease;
+}
+
+/* ===== FIX CONTACT OVERLAP GAP ===== */
+
+/* Add space below cards */
+.contact-grid {
+  margin-bottom: 40px;
+}
+
+/* Space for back button */
+.feature-contact .primary-btn {
+  margin-top: 30px;
+}
+
+/* Optional: center button nicely */
+.feature-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* ===== FIX CONTACT IMAGE SIZE ===== */
+
+.contact-img {
+  width: 110px;           /* increased size */
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid #22d3ee;
+  object-fit: cover;      /* VERY IMPORTANT → prevents stretching */
+  display: block;
+  margin: 0 auto 15px;
+}
+
+/* Optional: better card alignment */
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* ===== FIX HD IMAGE VISIBILITY ===== */
+
+.contact-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid #22d3ee;
+
+  object-fit: cover;       /* crop properly */
+  object-position: center; /* keep face centered */
+
+  image-rendering: auto;
+  max-width: 100%;
+
+  background-color: #020617; /* fallback if image fails */
+}
+/* ===== CHATBOT UI ===== */
+
+.chatbot-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  font-size: 22px;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.chatbot-box {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 300px;
+  height: 400px;
+  background: rgba(0,0,0,0.9);
+  border-radius: 15px;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* Header */
+.chat-header {
+  background: #22d3ee;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  color: black;
+  font-weight: bold;
+}
+
+/* Body */
+.chat-body {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+/* Messages */
+.bot-msg {
+  background: #1e293b;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.user-msg {
+  background: #22d3ee;
+  color: black;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+  text-align: right;
+}
+
+/* Input */
+.chat-input {
+  display: flex;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  background: #ec4899;
+  border: none;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#langSelect {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #22d3ee;
+  color: black;
+  cursor: pointer;
+}

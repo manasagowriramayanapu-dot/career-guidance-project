@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Career Guidance</title>
+  <link rel="stylesheet" href="new.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- 🎯 STAGE SELECT -->
+  <div class="stage-select">
+    <h3>Select Your Stage 🎯</h3>
+    <button onclick="selectStage('10th')">After 10th</button>
+    <button onclick="selectStage('12th')">After 12th</button>
+    <p id="stageMsg"></p>
+  </div>
+
+  <h2 id="mainTitle">Career Guidance 🚀</h2>
+
+  <!-- TOP BUTTONS -->
+  <div class="top-buttons">
+    <button onclick="showSection('courses')">Courses</button>
+    <button onclick="showSection('exams')">Exams</button>
+    <button onclick="showSection('colleges')">Colleges</button>
+  </div>
+
+  <!-- COURSES -->
+  <div id="coursesSection" class="card">
+    <h3>Career Options</h3>
+
+    <!-- 🔥 DYNAMIC OPTIONS -->
+    <div class="options" id="optionsContainer"></div>
+
+    <div id="infoBox" class="info-box"></div>
+    
+  </div>
+
+  <!-- EXAMS -->
+  <div id="examsSection" class="card hidden"></div>
+
+  <!-- COLLEGES -->
+  <div id="collegesSection" class="card hidden"></div>
+
+</div>
+
+<!-- CHATBOT -->
+<div class="chat-icon" onclick="toggleChat()">💬</div>
+
+<div class="chat-box" id="chatBox">
+  <div class="chat-header">
+    Career Assistant 🤖
+    <span onclick="toggleChat()">✖</span>
+  </div>
+  <div id="chatBody"></div>
+  <input type="text" id="chatInput" placeholder="Ask something..." onkeydown="handleChat(event)">
+</div>
+
+<!-- Career Notes Floating Icon -->
+<div id="careerNoteContainer" class="career-note-container">
+  <div class="note-toggle">✏️</div>
+  <textarea id="careerNote" placeholder="Write your career note here..."></textarea>
+  <button id="saveNoteBtn">Save</button>
+  <div id="notesList" class="notes-history"></div>
+</div>
+
+<script src="new.js"></script>
+</body>
+</html>

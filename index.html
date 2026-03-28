@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Advisor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    
+    <div class="logo">⚡ Career Advisor</div>
+    <ul class="nav-links">
+      <li><a href="#" onclick="showHome()">Home</a></li>
+      <li><a href="#" onclick="openColleges()">Colleges</a></li>
+      <li><a href="#" onclick="showFeatureMenu()">Features</a></li>
+      <li><a href="login.html">Sign In</a></li>
+      <li><a href="register.html" class="btn">Sign Up</a></li>
+    </ul>
+    <select id="langSelect" onchange="changeLanguage()">
+  <option value="en">English</option>
+  <option value="te">Telugu</option>
+  <option value="hi">Hindi</option>
+  <option value="kn">Kannada</option>
+  <option value="ta">Tamil</option>
+</select>
+  </nav>
+
+  <!-- HOME SECTION -->
+  <section id="homeSection" class="hero">
+    <h1>Your Personalized Career & College Guide</h1>
+    <p>Discover your path with AI-powered quizzes, career maps & nearby college suggestions.</p>
+    <div class="buttons">
+      <a href="#" class="primary-btn" onclick="startQuiz()">Start Your Quiz →</a>
+      <a href="#" class="secondary-btn" onclick="window.location.href='flowchart.html'">▶ Learn How It Works</a>
+    </div>
+
+    <div class="stats">
+      <div><h2>10K+</h2><p>Students Guided</p></div>
+      <div><h2>500+</h2><p>Career Paths</p></div>
+      <div><h2>1000+</h2><p>Colleges Listed</p></div>
+    </div>
+  </section>
+
+  <!-- FEATURES MENU -->
+  <section class="features-menu" id="featureMenu">
+    <h2>Select Feature</h2>
+    <ul>
+      <li><a href="#" onclick="showContact()">Contact</a></li>
+      <li><a href="#" onclick="showFeedback()">Feedback</a></li>
+      <li><a href="#" onclick="showQuizFeature()">Quiz</a></li>
+      <li><a href="#" onclick="window.location.href='new.html'">Carrer</a></li>
+    </ul>
+    <button class="primary-btn" onclick="showHome()">Go Home</button>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="feature-contact" id="contactSection">
+    <h2>Contact Team</h2>
+    <div class="contact-grid" id="contactContainer"></div>
+    <button class="primary-btn" onclick="showFeatureMenu()">Back to Features</button>
+  </section>
+
+  <!-- FEEDBACK SECTION -->
+  <section class="feature-feedback" id="feedbackSection">
+    <h2>Feedback</h2>
+    <form id="feedbackForm">
+      <input type="text" id="fbName" placeholder="Your Name" required>
+      <input type="email" id="fbEmail" placeholder="Your Email" required>
+      <textarea id="fbMessage" placeholder="Your Feedback" required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+    <button class="primary-btn" onclick="showFeatureMenu()">Back to Features</button>
+  </section>
+
+  <!-- QUIZ FEATURE -->
+  <section class="feature-quiz" id="quizFeatureSection">
+    <h2>Quiz</h2>
+    <p>Take our quiz to find personalized career paths and suitable colleges.</p>
+    <a href="#" class="primary-btn" onclick="startQuiz()">Start Quiz</a>
+    <button class="primary-btn" onclick="showFeatureMenu()">Back to Features</button>
+  </section>
+
+  <!-- ===== CHATBOT ===== -->
+<div class="chatbot-icon" onclick="toggleChatbot()">💬</div>
+
+<div class="chatbot-box" id="chatbotBox">
+  <div class="chat-header">
+    <span>Career Assistant 🤖</span>
+    <button onclick="toggleChatbot()">✖</button>
+  </div>
+
+  <div class="chat-body" id="chatBody">
+    <div class="bot-msg">Hi 👋 I'm your career assistant! Ask me anything.</div>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="chatInput" placeholder="Ask something...">
+    <button onclick="sendMessage()">➤</button>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

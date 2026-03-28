@@ -1,0 +1,427 @@
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+/* ===== TOP BUTTONS ===== */
+.top-buttons {
+  margin-bottom: 20px;
+}
+
+.top-buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+}
+
+/* Neon hover */
+.top-buttons button:hover {
+  box-shadow:
+    0 0 10px #22d3ee,
+    0 0 20px #22d3ee,
+    0 0 40px #ec4899;
+  transform: scale(1.05);
+}
+
+/* ===== CARD ===== */
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  width: 70%;
+  margin: auto;
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 0 10px rgba(34,211,238,0.3),
+    0 0 20px rgba(236,72,153,0.2);
+}
+
+/* Glow on hover */
+.card:hover {
+  box-shadow:
+    0 0 20px #22d3ee,
+    0 0 40px #ec4899;
+}
+
+/* ===== OPTIONS GRID ===== */
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.options button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #020617;
+  color: white;
+  cursor: pointer;
+}
+
+/* Neon hover */
+.options button:hover {
+  background: #22d3ee;
+  color: black;
+  box-shadow: 0 0 15px #22d3ee;
+}
+
+/* FULL WIDTH BUTTON */
+.full {
+  grid-column: span 3;
+}
+
+/* ===== INFO BOX ===== */
+.info-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(34,211,238,0.1);
+  border-left: 3px solid #22d3ee;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* ===== HIDDEN ===== */
+.hidden {
+  display: none;
+}
+
+/* ===== CHAT ICON ===== */
+.chat-icon {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Glow */
+.chat-icon:hover {
+  box-shadow:
+    0 0 15px #22d3ee,
+    0 0 30px #ec4899;
+}
+
+/* ===== CHAT BOX ===== */
+.chat-box {
+  position: fixed;
+  bottom: 80px;
+  left: 20px;
+  width: 280px;
+  background: rgba(0,0,0,0.9);
+  color: white;
+  border-radius: 10px;
+  display: none;
+  flex-direction: column;
+
+  box-shadow:
+    0 0 15px #22d3ee,
+    0 0 30px rgba(236,72,153,0.5);
+}
+
+/* ===== CHAT HEADER ===== */
+.chat-header {
+  padding: 10px;
+  background: #22d3ee;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== CHAT BODY ===== */
+#chatBody {
+  height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+/* ===== CHAT INPUT ===== */
+#chatInput {
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #020617;
+  color: white;
+}
+/* ===== STAGE SELECT ===== */
+.stage-select {
+  margin-bottom: 20px;
+}
+
+.stage-select button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+}
+
+.stage-select button:hover {
+  box-shadow: 0 0 15px #22d3ee;
+}
+
+#stageMsg {
+  margin-top: 10px;
+  color: #22d3ee;
+}
+/* ===== CONTAINER ===== */
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+/* ===== TOP BUTTONS ===== */
+.top-buttons {
+  margin-bottom: 20px;
+}
+
+.top-buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+}
+
+.top-buttons button:hover {
+  box-shadow:
+    0 0 10px #22d3ee,
+    0 0 20px #22d3ee,
+    0 0 40px #ec4899;
+  transform: scale(1.05);
+}
+
+/* ===== CARD ===== */
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  width: 70%;
+  margin: auto;
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 0 10px rgba(34,211,238,0.3),
+    0 0 20px rgba(236,72,153,0.2);
+}
+
+.card:hover {
+  box-shadow:
+    0 0 20px #22d3ee,
+    0 0 40px #ec4899;
+}
+
+/* ===== OPTIONS GRID ===== */
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.options button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #020617;
+  color: white;
+  cursor: pointer;
+}
+
+.options button:hover {
+  background: #22d3ee;
+  color: black;
+  box-shadow: 0 0 15px #22d3ee;
+}
+
+.full { grid-column: span 3; }
+
+/* ===== INFO BOX ===== */
+.info-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(34,211,238,0.1);
+  border-left: 3px solid #22d3ee;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* ===== HIDDEN ===== */
+.hidden { display: none; }
+
+/* ===== CHAT ICON ===== */
+.chat-icon {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.chat-icon:hover {
+  box-shadow:
+    0 0 15px #22d3ee,
+    0 0 30px #ec4899;
+}
+
+/* ===== CHAT BOX ===== */
+.chat-box {
+  position: fixed;
+  bottom: 80px;
+  left: 20px;
+  width: 280px;
+  background: rgba(0,0,0,0.9);
+  color: white;
+  border-radius: 10px;
+  display: none;
+  flex-direction: column;
+  box-shadow:
+    0 0 15px #22d3ee,
+    0 0 30px rgba(236,72,153,0.5);
+}
+
+/* ===== CHAT HEADER ===== */
+.chat-header {
+  padding: 10px;
+  background: #22d3ee;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== CHAT BODY ===== */
+#chatBody {
+  height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+/* ===== CHAT INPUT ===== */
+#chatInput {
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #020617;
+  color: white;
+}
+
+/* ===== STAGE SELECT ===== */
+.stage-select {
+  margin-bottom: 20px;
+}
+
+.stage-select button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  color: white;
+  cursor: pointer;
+}
+
+.stage-select button:hover {
+  box-shadow: 0 0 15px #22d3ee;
+}
+
+#stageMsg { margin-top: 10px; color: #22d3ee; }
+
+/* Career Notes Floating Widget */
+.career-note-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 260px;
+  background: rgba(2,6,23,0.95);
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 1000;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.note-toggle {
+  font-size: 24px;
+  cursor: pointer;
+  text-align: center;
+}
+
+#careerNote {
+  width: 100%;
+  height: 60px;
+  resize: none;
+  padding: 6px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #020617;
+  color: white;
+  display: none; /* hidden until toggle */
+}
+
+#saveNoteBtn {
+  padding: 6px 10px;
+  background: linear-gradient(45deg, #22d3ee, #ec4899);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  display: none; /* hidden until toggle */
+}
+
+#saveNoteBtn:hover {
+  background: linear-gradient(45deg, #ec4899, #22d3ee);
+}
+
+.notes-history {
+  max-height: 200px;
+  overflow-y: auto;
+  border-top: 1px dashed #334155;
+  padding-top: 4px;
+}
+
+.note-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 6px;
+  padding: 4px 2px;
+  border-bottom: 1px dotted #334155;
+}
+
+.note-text {
+  color: #cbd5f5;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+.note-date {
+  font-size: 10px;
+  color: #94a3b8;
+  text-align: right;
+}

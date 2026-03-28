@@ -1,0 +1,20 @@
+about me
+👤 Name: New User 🎯 Career Path: TECH 🚀
+skills
+Based on your quiz, your strength is in TECH 🚀
+in that tech
+💻 Tech careers: - Software Developer - Web Developer - AI Engineer - Data Analyst
+
+
+
+You: 10th courses
+
+Bot: For After 10th: Choose Diploma, Intermediate, ITI, Vocational, Sports, Fine Arts.
+
+You: 10th diploma college
+
+Bot: Recommended Colleges: Polytechnic Colleges, Engineering Diploma Institutes
+
+You: 12th engineering exam
+
+Bot: JEE, EAMCET
